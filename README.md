@@ -62,7 +62,7 @@ Retail performance analysis on the Superstore dataset, covering monthly trends, 
 |---|---|
 | **Data science** | Strengthening data science and machine learning fundamentals. |
 | **AI engineering** | LLMs and RAG. |
-| **Backend** | Backend development for SDE roles. |
+| **Backend** | APIs, databases and system fundamentals. |
 | **SQL** | Window functions and query design. |
 | **DSA** | Data structures and algorithms in C++. |
 | **GenAI reliability** | Measuring how reliable AI-generated answers are, not just building them. |
