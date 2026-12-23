@@ -57,11 +57,10 @@ Retail performance analysis on the Superstore dataset, covering monthly trends, 
 
 ## What I'm working on now
 
-*Target: complete this learning by **May 2027**.*
 
 | Focus | What I'm exploring |
 |---|---|
-| **Data science** | Krish Naik's Complete Data Science course. |
+| **Data science** | Strengthening data science and machine learning fundamentals. |
 | **AI engineering** | LLMs and RAG. |
 | **Backend** | Backend development for SDE roles. |
 | **SQL** | Window functions and query design. |
