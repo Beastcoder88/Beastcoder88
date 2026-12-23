@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Akash%20Ranjan&fontSize=52&fontColor=ffffff&fontAlignY=33&desc=DATA%20ANALYTICS%20%E2%80%A2%20GENAI%20%E2%80%A2%20C%2B%2B%20DATA%20SYSTEMS&descAlignY=58&descSize=14&animation=fadeIn&color=0:0f172a,48:164e63,100:0891b2" width="100%" alt="Akash Ranjan: data analytics, GenAI and C++ data systems" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Akash%20Ranjan&fontSize=52&fontColor=ffffff&fontAlignY=33&desc=DATA%20ANALYTICS%20%E2%80%A2%20AI%20ENGINEERING%20%E2%80%A2%20BACKEND&descAlignY=58&descSize=14&animation=fadeIn&color=0:0f172a,48:164e63,100:0891b2" width="100%" alt="Akash Ranjan: data analytics, AI engineering and backend" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Aspiring+data+analyst;SQL+%E2%80%A2+Power+BI+%E2%80%A2+Python;Exploring+GenAI+for+plain-English+data+questions;Building+data+systems+from+scratch+in+C%2B%2B" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Aspiring+data+analyst;SQL+%E2%80%A2+Power+BI+%E2%80%A2+Python;Learning+AI+engineering%3A+LLMs+and+RAG;Learning+backend+for+SDE;Building+data+systems+from+scratch+in+C%2B%2B" alt="Typing introduction" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash-ranjan-071917325)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Beast_coder_88/)
@@ -17,7 +17,7 @@
 
 I'm **Akash**, an aspiring data analyst and 3rd-year B.Tech student at **IIIT Bhubaneswar**. I turn raw data into answers with **SQL, Power BI and Python**.
 
-I'm exploring how GenAI can let non-technical teams ask questions of their data in plain English. I also build things from scratch in **C++** to understand how data systems work under the hood.
+I'm also learning **AI engineering (LLMs and RAG)** alongside **backend development** for SDE roles. I'm exploring how GenAI can let non-technical teams ask questions of their data in plain English. I also build things from scratch in **C++** to understand how data systems work under the hood.
 
 ---
 
@@ -57,8 +57,13 @@ Retail performance analysis on the Superstore dataset, covering monthly trends, 
 
 ## What I'm working on now
 
+*Target: complete this learning by **May 2027**.*
+
 | Focus | What I'm exploring |
 |---|---|
+| **Data science** | Krish Naik's Complete Data Science course. |
+| **AI engineering** | LLMs and RAG. |
+| **Backend** | Backend development for SDE roles. |
 | **SQL** | Window functions and query design. |
 | **DSA** | Data structures and algorithms in C++. |
 | **GenAI reliability** | Measuring how reliable AI-generated answers are, not just building them. |
@@ -97,11 +102,15 @@ Retail performance analysis on the Superstore dataset, covering monthly trends, 
 ## Contribution activity
 
 <div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Beastcoder88/Beastcoder88/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Beastcoder88/Beastcoder88/output/github-snake.svg" alt="Contribution snake" />
+  <img src="https://raw.githubusercontent.com/Beastcoder88/Beastcoder88/output/github-snake.svg" alt="A snake animation moving across my GitHub contribution graph" />
 </picture>
+
 </div>
+
+---
 
 ## A few things I care about
 
@@ -113,7 +122,5 @@ Retail performance analysis on the Superstore dataset, covering monthly trends, 
 ---
 
 ## Let's connect
-
-I'm open to **data analyst internships and entry-level roles**.
 
 [LinkedIn](https://www.linkedin.com/in/akash-ranjan-071917325) · [LeetCode](https://leetcode.com/u/Beast_coder_88/) · [Email](mailto:akashranjan586@gmail.com) · [GitHub](https://github.com/Beastcoder88)
