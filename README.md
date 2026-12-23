@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Akash%20Ranjan&fontSize=52&fontColor=ffffff&fontAlignY=33&desc=DATA%20ANALYTICS%20%E2%80%A2%20AI%20ENGINEERING%20%E2%80%A2%20BACKEND&descAlignY=58&descSize=14&animation=fadeIn&color=0:0f172a,48:164e63,100:0891b2" width="100%" alt="Akash Ranjan: data analytics, AI engineering and backend" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Akash%20Ranjan&fontSize=52&fontColor=ffffff&fontAlignY=33&desc=DATA%20SCIENCE%20%E2%80%A2%20AI%20ENGINEERING%20%E2%80%A2%20BACKEND&descAlignY=58&descSize=14&animation=fadeIn&color=0:0f172a,48:164e63,100:0891b2" width="100%" alt="Akash Ranjan: data science, AI engineering and backend" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Aspiring+data+analyst;SQL+%E2%80%A2+Power+BI+%E2%80%A2+Python;Learning+AI+engineering%3A+LLMs+and+RAG;Learning+backend+for+SDE;Building+data+systems+from+scratch+in+C%2B%2B" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Aspiring+data+scientist;SQL+%E2%80%A2+Power+BI+%E2%80%A2+Python;AI+engineering%3A+LLMs+and+RAG;Backend+development;Building+data+systems+from+scratch+in+C%2B%2B" alt="Typing introduction" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash-ranjan-071917325)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Beast_coder_88/)
@@ -15,21 +15,21 @@
 
 ## `whoami` — A little about me
 
-I'm **Akash**, an aspiring data analyst and 3rd-year B.Tech student at **IIIT Bhubaneswar**. I turn raw data into answers with **SQL, Power BI and Python**.
+I'm **Akash**, an aspiring data scientist and 3rd-year B.Tech student at **IIIT Bhubaneswar**. I explore data, find patterns and turn them into insights with **SQL, Power BI and Python**.
 
-I'm also learning **AI engineering (LLMs and RAG)** alongside **backend development** for SDE roles. I'm exploring how GenAI can let non-technical teams ask questions of their data in plain English. I also build things from scratch in **C++** to understand how data systems work under the hood.
+I also work on **AI engineering (LLMs and RAG)** and **backend development**. I'm exploring how GenAI can let non-technical teams ask questions of their data in plain English. I also build things from scratch in **C++** to understand how data systems work under the hood.
 
 ---
 
 ## Selected work
 
-*A few projects that show what I like building, from analytics dashboards to data infrastructure.*
+*A few projects that show what I like building, from data analysis to data infrastructure.*
 
 ### 01 · [OTT Platforms Analytics with GenAI Layer](https://github.com/Beastcoder88/OTT-platforms-analytics-with-GenAI-Layer)
 
 [![Source code](https://img.shields.io/badge/Source_code-181717?style=flat-square&logo=github)](https://github.com/Beastcoder88/OTT-platforms-analytics-with-GenAI-Layer)
 
-End-to-end OTT analytics, with a Gemini-powered text-to-SQL layer that lets users ask questions in plain English.
+An end-to-end study of OTT churn and viewership data, with a Gemini-powered text-to-SQL layer that lets users ask questions in plain English.
 
 - **Data:** Python, SQL, SQLite/MySQL.
 - **Dashboards:** Power BI dashboards for churn and viewership.
@@ -49,7 +49,7 @@ A vector database written in C++17 with nearest-neighbor search and binary persi
 
 [![Source code](https://img.shields.io/badge/Source_code-181717?style=flat-square&logo=github)](https://github.com/Beastcoder88/Sales-trend-analysis)
 
-Retail performance analysis on the Superstore dataset, covering monthly trends, category contributions and profitability.
+Exploratory analysis of retail performance on the Superstore dataset, covering monthly trends, category contributions and profitability.
 
 - **Tools:** Python, Plotly, Jupyter.
 
@@ -57,12 +57,8 @@ Retail performance analysis on the Superstore dataset, covering monthly trends, 
 
 ## What I'm working on now
 
-
 | Focus | What I'm exploring |
 |---|---|
-| **Data science** | Strengthening data science and machine learning fundamentals. |
-| **AI engineering** | LLMs and RAG. |
-| **Backend** | APIs, databases and system fundamentals. |
 | **SQL** | Window functions and query design. |
 | **DSA** | Data structures and algorithms in C++. |
 | **GenAI reliability** | Measuring how reliable AI-generated answers are, not just building them. |
@@ -74,16 +70,20 @@ Retail performance analysis on the Superstore dataset, covering monthly trends, 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,mysql,sqlite,cmake" alt="Python, C++, MySQL, SQLite and CMake" />
+<img src="https://skillicons.dev/icons?i=python,cpp,sklearn,fastapi,mysql,postgres,sqlite,redis,docker,aws,git,github,cmake" alt="Python, C++, scikit-learn, FastAPI, MySQL, PostgreSQL, SQLite, Redis, Docker, AWS, Git, GitHub and CMake" />
 
 </div>
 
 | Area | Tools & skills |
 |---|---|
+| **Data science & ML** | Statistics, scikit-learn, feature engineering, model evaluation |
+| **Python** | pandas, NumPy, SQLAlchemy, data generation and cleaning |
 | **SQL** | Joins, CTEs, window functions, cohort and retention analysis |
 | **Power BI** | Data modeling, DAX measures, interactive dashboards |
-| **Python** | pandas, NumPy, SQLAlchemy, data generation and cleaning |
-| **GenAI** | LLM APIs, text-to-SQL, prompt design, checking AI output |
+| **AI engineering** | LLM APIs, LangChain, LangGraph, embeddings, vector databases, RAG pipelines |
+| **GenAI quality** | Text-to-SQL, prompt design, LLM evaluation, checking AI output |
+| **Backend** | FastAPI, REST APIs, PostgreSQL, Redis, authentication |
+| **Deployment** | Git, GitHub Actions, Docker, AWS |
 | **C++** | C++17, data structures and algorithms, CMake, benchmarking |
 | **Excel** | Quick analysis and cleaning |
 
@@ -113,8 +113,8 @@ Retail performance analysis on the Superstore dataset, covering monthly trends, 
 
 ## A few things I care about
 
-- **Answers from data:** turning raw data into something people can use.
-- **Accessible analytics:** letting non-technical teams ask questions in plain English.
+- **Insights from data:** turning raw data into findings people can act on.
+- **Accessible data:** letting non-technical teams ask questions in plain English.
 - **Reliable AI:** checking AI output and measuring how far it can be trusted.
 - **Fundamentals:** understanding how data systems work under the hood.
 
