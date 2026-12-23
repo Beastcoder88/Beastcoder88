@@ -96,36 +96,12 @@ Retail performance analysis on the Superstore dataset, covering monthly trends, 
 
 ## Contribution activity
 
-name: Generate contribution snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches: [main]
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Beastcoder88/Beastcoder88/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Beastcoder88/Beastcoder88/output/github-snake.svg" alt="Contribution snake" />
+</picture>
+</div>
 ## A few things I care about
 
 - **Answers from data:** turning raw data into something people can use.
