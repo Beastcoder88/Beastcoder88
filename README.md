@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Akash%20Ranjan&fontSize=52&fontColor=ffffff&fontAlignY=33&desc=DATA%20SCIENCE%20%E2%80%A2%20AI%20ENGINEERING%20%E2%80%A2%20BACKEND&descAlignY=58&descSize=14&animation=fadeIn&color=0:0f172a,48:164e63,100:0891b2" width="100%" alt="Akash Ranjan: data science, AI engineering and backend" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Aspiring+data+scientist;SQL+%E2%80%A2+Power+BI+%E2%80%A2+Python;AI+engineering%3A+LLMs+and+RAG;Backend+development;Building+data+systems+from+scratch+in+C%2B%2B" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Aspiring+data+scientist;SQL+%E2%80%A2+Power+BI+%E2%80%A2+Python;Learning+AI+engineering%3A+LLMs+and+RAG;Learning+backend+development;Building+data+systems+from+scratch+in+C%2B%2B" alt="Typing introduction" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash-ranjan-071917325)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Beast_coder_88/)
@@ -17,7 +17,7 @@
 
 I'm **Akash**, an aspiring data scientist and 3rd-year B.Tech student at **IIIT Bhubaneswar**. I explore data, find patterns and turn them into insights with **SQL, Power BI and Python**.
 
-I also work on **AI engineering (LLMs and RAG)** and **backend development**. I'm exploring how GenAI can let non-technical teams ask questions of their data in plain English. I also build things from scratch in **C++** to understand how data systems work under the hood.
+I'm currently learning **data science**, **AI engineering (LLMs and RAG)** and **backend development**. I'm exploring how GenAI can let non-technical teams ask questions of their data in plain English. I also build things from scratch in **C++** to understand how data systems work under the hood.
 
 ---
 
@@ -59,6 +59,9 @@ Exploratory analysis of retail performance on the Superstore dataset, covering m
 
 | Focus | What I'm exploring |
 |---|---|
+| **Data science** | Learning data science and machine learning fundamentals. |
+| **AI engineering** | Learning LLMs and RAG. |
+| **Backend** | Learning APIs, databases and system fundamentals. |
 | **SQL** | Window functions and query design. |
 | **DSA** | Data structures and algorithms in C++. |
 | **GenAI reliability** | Measuring how reliable AI-generated answers are, not just building them. |
@@ -70,20 +73,16 @@ Exploratory analysis of retail performance on the Superstore dataset, covering m
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,sklearn,fastapi,mysql,postgres,sqlite,redis,docker,aws,git,github,cmake" alt="Python, C++, scikit-learn, FastAPI, MySQL, PostgreSQL, SQLite, Redis, Docker, AWS, Git, GitHub and CMake" />
+<img src="https://skillicons.dev/icons?i=python,cpp,mysql,sqlite,cmake" alt="Python, C++, MySQL, SQLite and CMake" />
 
 </div>
 
 | Area | Tools & skills |
 |---|---|
-| **Data science & ML** | Statistics, scikit-learn, feature engineering, model evaluation |
-| **Python** | pandas, NumPy, SQLAlchemy, data generation and cleaning |
 | **SQL** | Joins, CTEs, window functions, cohort and retention analysis |
 | **Power BI** | Data modeling, DAX measures, interactive dashboards |
-| **AI engineering** | LLM APIs, LangChain, LangGraph, embeddings, vector databases, RAG pipelines |
-| **GenAI quality** | Text-to-SQL, prompt design, LLM evaluation, checking AI output |
-| **Backend** | FastAPI, REST APIs, PostgreSQL, Redis, authentication |
-| **Deployment** | Git, GitHub Actions, Docker, AWS |
+| **Python** | pandas, NumPy, SQLAlchemy, data generation and cleaning |
+| **GenAI** | LLM APIs, text-to-SQL, prompt design, checking AI output |
 | **C++** | C++17, data structures and algorithms, CMake, benchmarking |
 | **Excel** | Quick analysis and cleaning |
 
