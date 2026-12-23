@@ -102,6 +102,7 @@ Retail performance analysis on the Superstore dataset, covering monthly trends, 
   <img src="https://raw.githubusercontent.com/Beastcoder88/Beastcoder88/output/github-snake.svg" alt="Contribution snake" />
 </picture>
 </div>
+
 ## A few things I care about
 
 - **Answers from data:** turning raw data into something people can use.
