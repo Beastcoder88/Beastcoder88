@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Akash%20Ranjan&fontSize=52&fontColor=ffffff&fontAlignY=33&desc=DATA%20SCIENCE%20%E2%80%A2%20AI%20ENGINEERING%20%E2%80%A2%20BACKEND&descAlignY=58&descSize=14&animation=fadeIn&color=0:0f172a,48:164e63,100:0891b2" width="100%" alt="Akash Ranjan: data science, AI engineering and backend" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Akash%20Ranjan&fontSize=52&fontColor=ffffff&fontAlignY=33&desc=AI%20ENGINEERING%20%E2%80%A2%20DATA%20%E2%80%A2%20BACKEND&descAlignY=58&descSize=14&animation=fadeIn&color=0:0f172a,48:164e63,100:0891b2" width="100%" alt="Akash Ranjan: AI engineering, data and backend" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Aspiring+data+scientist;SQL+%E2%80%A2+Power+BI+%E2%80%A2+Python;Learning+AI+engineering%3A+LLMs+and+RAG;Learning+backend+development;Building+data+systems+from+scratch+in+C%2B%2B" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Aspiring+AI+engineer;SQL+%E2%80%A2+Power+BI+%E2%80%A2+Python;Learning+AI+engineering%3A+LLMs+and+RAG;Learning+backend+development;Building+data+systems+from+scratch+in+C%2B%2B" alt="Typing introduction" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash-ranjan-071917325)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Beast_coder_88/)
@@ -15,9 +15,9 @@
 
 ## `whoami` — A little about me
 
-I'm **Akash**, an aspiring data scientist and 3rd-year B.Tech student at **IIIT Bhubaneswar**. I explore data, find patterns and turn them into insights with **SQL, Power BI and Python**.
+I'm **Akash**, an aspiring AI engineer and 3rd-year B.Tech student at **IIIT Bhubaneswar**. I explore data, find patterns and turn them into insights with **SQL, Power BI and Python**.
 
-I'm currently learning **data science**, **AI engineering (LLMs and RAG)** and **backend development**. I'm exploring how GenAI can let non-technical teams ask questions of their data in plain English. I also build things from scratch in **C++** to understand how data systems work under the hood.
+I'm currently learning **ML foundations**, **AI engineering (LLMs and RAG)** and **backend development**. I'm exploring how GenAI can let non-technical teams ask questions of their data in plain English. I also build things from scratch in **C++** to understand how data systems work under the hood.
 
 ---
 
@@ -34,6 +34,11 @@ An end-to-end study of OTT churn and viewership data, with a Gemini-powered text
 - **Data:** Python, SQL, SQLite/MySQL.
 - **Dashboards:** Power BI dashboards for churn and viewership.
 - **App & GenAI:** Streamlit app and Gemini-powered text-to-SQL.
+
+<p align="center">
+  <img src="shot1.png" width="49%" alt="OTT project screenshot 1" />
+  <img src="shot2.png" width="49%" alt="OTT project screenshot 2" />
+</p>
 
 ### 02 · [VectorDB — A vector database built from scratch](https://github.com/Beastcoder88/VectorDB)
 
@@ -59,7 +64,7 @@ Exploratory analysis of retail performance on the Superstore dataset, covering m
 
 | Focus | What I'm exploring |
 |---|---|
-| **Data science** | Learning data science and machine learning fundamentals. |
+| **ML foundations** | Learning machine learning fundamentals. |
 | **AI engineering** | Learning LLMs and RAG. |
 | **Backend** | Learning APIs, databases and system fundamentals. |
 | **SQL** | Window functions and query design. |
